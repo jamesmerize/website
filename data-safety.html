@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Safety &amp; Deletion — LittleScout</title>
+  <meta name="description" content="Data safety overview, permissions breakdown, and step-by-step data deletion instructions for LittleScout (com.littlescoutkids.app.mdwdhl).">
+  <link rel="icon" type="image/jpeg" href="assets/scout-icon.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/scout-icon.jpg" alt="LittleScout fox icon">
+        <span>
+          <span class="brand-name">LittleScout</span>
+          <span class="brand-tag">Kids Under 5 · Android</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="data-safety.html" aria-current="page">Data Safety</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="doc-hero">
+    <div class="container">
+      <h1>Data Safety &amp; Deletion</h1>
+      <p class="doc-meta">Transparency guide for parents &amp; Google Play Store review &nbsp;·&nbsp; Package: <code>com.littlescoutkids.app.mdwdhl</code></p>
+    </div>
+  </section>
+
+  <main id="main" class="container doc-layout">
+    <aside class="doc-toc" aria-label="On this page">
+      <h2>On This Page</h2>
+      <ul>
+        <li><a href="#overview">Safety at a Glance</a></li>
+        <li><a href="#table">Data Handling Summary</a></li>
+        <li><a href="#delete-local">Delete App Data</a></li>
+        <li><a href="#delete-backup">Delete Android Backups</a></li>
+        <li><a href="#delete-support">Delete Support Emails</a></li>
+        <li><a href="#contact">Questions</a></li>
+      </ul>
+    </aside>
+
+    <article class="doc-content">
+      <div class="callout" id="overview">
+        <strong>No Accounts to Delete:</strong> LittleScout does not create user accounts or store child profiles on external servers. All paintings, learning progress, and parent settings stay locally on your device.
+      </div>
+
+      <h2 id="table">1. Data Handling Summary</h2>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Collected by LittleScout Servers?</th>
+              <th>Shared With Third Parties?</th>
+              <th>Details</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Child’s Name, Email, Phone, Age Input</td>
+              <td>No</td>
+              <td>No</td>
+              <td>No sign-in or profile form exists. Only a local starting stage (e.g. Tiny Taps) is saved on device.</td>
+            </tr>
+            <tr>
+              <td>Photos, Video, Audio / Microphone</td>
+              <td>No</td>
+              <td>No</td>
+              <td>No camera, microphone, or storage permissions are requested.</td>
+            </tr>
+            <tr>
+              <td>Precise or Approximate Location</td>
+              <td>No</td>
+              <td>No</td>
+              <td>No location permissions are requested.</td>
+            </tr>
+            <tr>
+              <td>Advertising ID / Ad Tracking</td>
+              <td>No</td>
+              <td>No</td>
+              <td>Zero ads, zero ad SDKs, and no <code>AD_ID</code> permission.</td>
+            </tr>
+            <tr>
+              <td>Saved Drawings &amp; Progress</td>
+              <td>No (Local only)</td>
+              <td>No</td>
+              <td>Stored in private app preferences (<code>tap_color_prefs.xml</code>). Optionally backed up by Android Auto Backup to your own Google account.</td>
+            </tr>
+            <tr>
+              <td>Purchases &amp; Subscriptions</td>
+              <td>Processed by Google Play</td>
+              <td>Google Play Billing</td>
+              <td>Handled securely by Google Play Billing 8.0. LittleScout never sees card numbers or payment details.</td>
+            </tr>
+            <tr>
+              <td>App Integrity / Security Signals</td>
+              <td>No (Firebase SDK)</td>
+              <td>Google Firebase App Check</td>
+              <td>The current build includes Firebase AI Logic &amp; App Check (reCAPTCHA Enterprise), which may transmit standard app-integrity/device signals to Google strictly to prevent abuse.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-warn">
+        <strong>Encryption &amp; Security:</strong> All network requests made by Google Play Billing and Firebase App Check use HTTPS/TLS encryption in transit. LittleScout contains no external trackers or third-party ad networks.
+      </div>
+
+      <h2 id="delete-local">2. How to Delete Your LittleScout Data (3 Easy Ways)</h2>
+      <h3>Option A — Inside LittleScout (Recommended)</h3>
+      <ol>
+        <li>Open LittleScout and tap the <strong>Grown-Ups</strong> lock icon.</li>
+        <li>Solve the quick multiplication question to enter <strong>Grown-Ups Corner</strong>.</li>
+        <li>Tap the <strong>Settings</strong> tab.</li>
+        <li>Scroll to <strong>Reset Saved Progress</strong> and tap <strong>Reset</strong> to confirm.</li>
+      </ol>
+      <p>This immediately erases all saved paintings, activity history, tried offline tips, and starting stage preferences on your device.</p>
+
+      <h3>Option B — Clear App Storage in Android Settings</h3>
+      <ol>
+        <li>Open your Android device’s <strong>Settings</strong> app.</li>
+        <li>Go to <strong>Apps → LittleScout → Storage &amp; cache</strong>.</li>
+        <li>Tap <strong>Clear storage</strong> (or <strong>Clear data</strong>).</li>
+      </ol>
+
+      <h3>Option C — Uninstall LittleScout</h3>
+      <p>Press and hold the LittleScout icon on your home screen (or open Google Play → LittleScout) and tap <strong>Uninstall</strong>. All local app data is removed immediately. Note that uninstalling does not cancel an active Google Play subscription — cancel subscriptions inside Google Play → Payments &amp; subscriptions → Subscriptions.</p>
+
+      <h2 id="delete-backup">3. Removing Android Cloud Backups</h2>
+      <p>If Android Backup is enabled on your phone or tablet, Android may keep an encrypted copy of your local <code>tap_color_prefs.xml</code> file in your own Google account backup. To remove it:</p>
+      <ol>
+        <li>Open Android <strong>Settings → Google → Backup</strong> (path may vary slightly by device brand).</li>
+        <li>Manage or delete your device backup data associated with LittleScout.</li>
+      </ol>
+
+      <h2 id="delete-support">4. Deleting Support Emails</h2>
+      <p>If you previously contacted <a href="mailto:support@littlescoutkids.com">support@littlescoutkids.com</a> and would like us to delete your email thread and contact address from our inbox, send a short email with the subject <strong>“Delete Support Data”</strong>. We will delete it within 30 days and confirm by reply.</p>
+
+      <h2 id="contact">5. Questions About Data Safety?</h2>
+      <p>Email our team anytime at <a href="mailto:support@littlescoutkids.com">support@littlescoutkids.com</a> or read our full <a href="privacy.html">Privacy Policy</a>.</p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>LittleScout</h3>
+          <p>A joyful, calm, ad-free early learning and tap-to-color companion for children under 5.</p>
+          <p>Contact: <a href="mailto:support@littlescoutkids.com" style="color:#FFD43B;">support@littlescoutkids.com</a></p>
+        </div>
+        <div>
+          <h3>Policies &amp; Safety</h3>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Use</a></li>
+            <li><a href="data-safety.html">Data Safety &amp; Deletion</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Help &amp; App</h3>
+          <ul class="footer-links">
+            <li><a href="support.html">Parent Support &amp; FAQ</a></li>
+            <li><a href="index.html#worlds">8 Learning Worlds</a></li>
+            <li><a href="index.html#pricing">Free vs Full Family Pack</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 LittleScout (littlescoutkids.com). All rights reserved.</span>
+        <span>Android package: com.littlescoutkids.app.mdwdhl</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
